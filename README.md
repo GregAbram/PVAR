@@ -87,9 +87,8 @@ their PVLink objects from `Assets/Editor/PVARContent.cs`. Quest builds use the
 AprilTags package's rendering defaults (AprilTags README: Performance on
 Quest).
 
-The DataManager repository is private, so Unity needs your GitHub sign-in to
-download its packages. After changing their pin, open the project in the
-Editor once so it fetches them; a batch build run over ssh can't sign in.
+The DataManager repository is public, so Unity downloads its packages with no
+GitHub sign-in, in the Editor or in a batch build run over ssh.
 
 ## Scripts
 
